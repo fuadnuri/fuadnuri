@@ -31,6 +31,13 @@ I build robust, scalable backend systems and full-stack web applications. My cor
 
 ---
 
+## 🚀 Featured Projects
+
+- **[taskhub](https://github.com/fuadnuri/taskhub)**: A Go REST API for organizations, projects, and tasks, with role-based permissions, JWT authentication with refresh tokens, invitations, and notifications. Runs on PostgreSQL 16 and Redis 7 via Docker Compose.
+- **[Go-chat](https://github.com/fuadnuri/Go-chat)**: A real-time chat server in Go, using Gin for HTTP routes and Gorilla WebSocket for live messaging. Includes user auth middleware, PostgreSQL persistence for users, rooms, and messages, and graceful shutdown.
+
+---
+
 ## 🛠 Tech Stack
 
 <div align="center">
