@@ -24,9 +24,9 @@
 
 I build robust, scalable backend systems and full-stack web applications. My core expertise is in **Python** and **Go**, and I'm fluent across the modern backend ecosystem from REST APIs to microservices to real-time systems.
 
-- 🔭 Currently building production-grade APIs with **FastAPI**, and **Golang**
+- 🔭 Currently building production-grade APIs with **FastAPI** and **Go**
 - 🌐 Comfortable on the frontend with **Next.js**
-- 💬 Ask me about **FastAPI · Go · Gin· PostgreSQL · REST APIs · Scalability · Load balancing · Scalability**
+- 💬 Ask me about **FastAPI · Go · Gin · PostgreSQL · REST APIs · Scalability · Load balancing**
 - ⚡ I care about clean architecture, performance, and developer experience
 
 ---
@@ -55,8 +55,8 @@ I build robust, scalable backend systems and full-stack web applications. My cor
 ## 📊 GitHub Stats
 
 <div align="center">
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=fuadnuri&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fuadnuri&layout=compact&langs_count=10&theme=tokyonight&hide_border=true" />
+<img height="160" alt="GitHub stats for fuadnuri" src="https://github-readme-stats.vercel.app/api?username=fuadnuri&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img alt="Top languages used by fuadnuri" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fuadnuri&layout=compact&langs_count=10&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -70,6 +70,6 @@ I build robust, scalable backend systems and full-stack web applications. My cor
 
 <div align="center">
 
-*"First, solve the problem. Then, write the code."*  John Johnson
+*"First, solve the problem. Then, write the code."* — John Johnson
 
 </div>
