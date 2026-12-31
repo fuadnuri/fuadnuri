@@ -3,10 +3,10 @@
 <text x="20" y="32" fill="#1f2328" font-size="14" font-weight="600" text-anchor="start">Languages I&#x27;ve used this past year</text>
 <text x="20" y="66" fill="#1f2328" font-size="13" font-weight="400" text-anchor="start">Python</text>
 <path d="M116 57h216.0q4 0 4 4v2q0 4-4 4h-216.0z" fill="#257de0"/>
-<text x="344" y="66" fill="#59636e" font-size="12" font-weight="400" text-anchor="start">48%</text>
+<text x="344" y="66" fill="#59636e" font-size="12" font-weight="400" text-anchor="start">46%</text>
 <text x="20" y="94" fill="#1f2328" font-size="13" font-weight="400" text-anchor="start">Go</text>
-<path d="M116 85h188.3q4 0 4 4v2q0 4-4 4h-188.3z" fill="#257de0"/>
-<text x="316.341" y="94" fill="#59636e" font-size="12" font-weight="400" text-anchor="start">42%</text>
+<path d="M116 85h211.8q4 0 4 4v2q0 4-4 4h-211.8z" fill="#257de0"/>
+<text x="339.81" y="94" fill="#59636e" font-size="12" font-weight="400" text-anchor="start">45%</text>
 <text x="20" y="122" fill="#1f2328" font-size="13" font-weight="400" text-anchor="start">Shell</text>
 <path d="M116 113h16.1q4 0 4 4v2q0 4-4 4h-16.1z" fill="#257de0"/>
 <text x="144.054" y="122" fill="#59636e" font-size="12" font-weight="400" text-anchor="start">4%</text>
