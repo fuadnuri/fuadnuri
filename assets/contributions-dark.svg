@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" role="img" aria-label="44 contributions in the last 12 months" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" role="img" aria-label="45 contributions in the last 12 months" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
 <rect x=".5" y=".5" width="399" height="219" rx="6" fill="none" stroke="#3d444d"/>
-<text x="20" y="32" fill="#f0f6fc" font-size="14" font-weight="600" text-anchor="start">44 contributions in the last 12 months</text>
+<text x="20" y="32" fill="#f0f6fc" font-size="14" font-weight="600" text-anchor="start">45 contributions in the last 12 months</text>
 <path d="M20 162.5H380" stroke="#3d444d"/>
 <text x="35" y="180" fill="#9198a1" font-size="12" font-weight="400" text-anchor="middle">Jan</text>
 <path d="M26 162v-20.0q0-4 4-4h10q4 0 4 4v20.0z" fill="#338ced"/>
@@ -32,7 +32,7 @@
 <path d="M326 162v-28.0q0-4 4-4h10q4 0 4 4v28.0z" fill="#338ced"/>
 <text x="335" y="124" fill="#f0f6fc" font-size="12" font-weight="400" text-anchor="middle">4</text>
 <text x="365" y="180" fill="#9198a1" font-size="12" font-weight="400" text-anchor="middle">Dec</text>
-<path d="M356 162v-4.0q0-4 4-4h10q4 0 4 4v4.0z" fill="#338ced"/>
-<text x="365" y="148" fill="#f0f6fc" font-size="12" font-weight="400" text-anchor="middle">1</text>
+<path d="M356 162v-12.0q0-4 4-4h10q4 0 4 4v12.0z" fill="#338ced"/>
+<text x="365" y="140" fill="#f0f6fc" font-size="12" font-weight="400" text-anchor="middle">2</text>
 <text x="20" y="204" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">Updated 31 Dec 2026</text>
 </svg>

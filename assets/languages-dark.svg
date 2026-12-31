@@ -5,16 +5,16 @@
 <path d="M116 57h216.0q4 0 4 4v2q0 4-4 4h-216.0z" fill="#338ced"/>
 <text x="344" y="66" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">48%</text>
 <text x="20" y="94" fill="#f0f6fc" font-size="13" font-weight="400" text-anchor="start">Go</text>
-<path d="M116 85h193.4q4 0 4 4v2q0 4-4 4h-193.4z" fill="#338ced"/>
-<text x="321.398" y="94" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">43%</text>
+<path d="M116 85h188.3q4 0 4 4v2q0 4-4 4h-188.3z" fill="#338ced"/>
+<text x="316.341" y="94" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">42%</text>
 <text x="20" y="122" fill="#f0f6fc" font-size="13" font-weight="400" text-anchor="start">Shell</text>
-<path d="M116 113h16.6q4 0 4 4v2q0 4-4 4h-16.6z" fill="#338ced"/>
-<text x="144.582" y="122" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">4%</text>
+<path d="M116 113h16.1q4 0 4 4v2q0 4-4 4h-16.1z" fill="#338ced"/>
+<text x="144.054" y="122" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">4%</text>
 <text x="20" y="150" fill="#f0f6fc" font-size="13" font-weight="400" text-anchor="start">HTML</text>
-<path d="M116 141h10.7q4 0 4 4v2q0 4-4 4h-10.7z" fill="#338ced"/>
-<text x="138.709" y="150" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">3%</text>
+<path d="M116 141h10.3q4 0 4 4v2q0 4-4 4h-10.3z" fill="#338ced"/>
+<text x="138.332" y="150" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">3%</text>
 <text x="20" y="178" fill="#f0f6fc" font-size="13" font-weight="400" text-anchor="start">PowerShell</text>
-<path d="M116 169h2.3q4 0 4 4v2q0 4-4 4h-2.3z" fill="#338ced"/>
-<text x="130.284" y="178" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">1%</text>
+<path d="M116 169h2.1q4 0 4 4v2q0 4-4 4h-2.1z" fill="#338ced"/>
+<text x="130.123" y="178" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">1%</text>
 <text x="20" y="204" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">By code size in public repos, notebooks excluded</text>
 </svg>
